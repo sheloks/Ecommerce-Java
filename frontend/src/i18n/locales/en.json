@@ -1,0 +1,48 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "continue": "Continue",
+    "clear": "Clear",
+    "and": "and"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "cart": "Cart",
+    "orders": "Orders",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "welcome_back": "Welcome Back",
+    "sign_in_message": "Sign in to your account to continue",
+    "email_address": "Email Address",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot password?",
+    "sign_in": "Sign In",
+    "sign_up": "Sign up",
+    "create_account": "Create Account",
+    "join_message": "Join us and start shopping today",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "phone_number": "Phone Number",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "terms_agree": "I agree to the",
+    "terms_service": "Terms of Service",
+    "privacy_policy": "Privacy Policy",
+    "password_min": "Password must be at least 6 characters",
+    "passwords_no_match": "Passwords do not match"
+  }
+}

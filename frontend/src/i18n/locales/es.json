@@ -1,0 +1,48 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Volver",
+    "continue": "Continuar",
+    "clear": "Limpiar",
+    "and": "y"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "cart": "Carrito",
+    "orders": "Pedidos",
+    "profile": "Perfil",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "logout": "Cerrar sesión"
+  },
+  "auth": {
+    "welcome_back": "Bienvenido de Nuevo",
+    "sign_in_message": "Inicia sesión en tu cuenta para continuar",
+    "email_address": "Correo Electrónico",
+    "password": "Contraseña",
+    "confirm_password": "Confirmar Contraseña",
+    "remember_me": "Recordarme",
+    "forgot_password": "¿Olvidaste tu contraseña?",
+    "sign_in": "Iniciar Sesión",
+    "sign_up": "Regístrate",
+    "create_account": "Crear Cuenta",
+    "join_message": "Únete a nosotros y comienza a comprar hoy",
+    "first_name": "Nombre",
+    "last_name": "Apellido",
+    "phone_number": "Número de Teléfono",
+    "no_account": "¿No tienes una cuenta?",
+    "have_account": "¿Ya tienes una cuenta?",
+    "terms_agree": "Acepto los",
+    "terms_service": "Términos de Servicio",
+    "privacy_policy": "Política de Privacidad",
+    "password_min": "La contraseña debe tener al menos 6 caracteres",
+    "passwords_no_match": "Las contraseñas no coinciden"
+  }
+}
